@@ -13,4 +13,6 @@ else if (opcion == 2) {
     let numero2 = parseFloat(prompt("Ingrese el segundo numero"));
     let resultado = numero1 * numero2;
     let respuesta = alert("El resultado de la multiplicacion es: " + resultado);    
+
+    
 }   
