@@ -10,9 +10,14 @@ body{
 }
 
 h1{
-    align-items: flex-start;
+    align-items: center;
     display: flex;
     justify-content:center;
     height: 100vh;
-    font-size: 600%
+    font-size: 600%;
+    color: #d1dad3de;
+}
+
+body {
+  background-image: url('https://i.pinimg.com/originals/9d/58/37/9d5837c6f0cb8b18be6ddd1e2742472a.gif');
 }
